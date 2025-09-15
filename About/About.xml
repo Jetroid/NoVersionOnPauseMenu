@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+  <name>No Version In Pause Menu</name>
+  <author>Jetroid</author>
+  <packageId>Jetroid.DoNotDrawVersion</packageId>
+  <url></url>
+  <description>
+This mod makes it so the game does not display the version info in top left when game is paused.
+Version info has your steam name, which you may want to keep private if recording.
+  </description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+		</li>
+  </modDependencies>
+</ModMetaData>
